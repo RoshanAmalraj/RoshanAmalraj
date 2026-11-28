@@ -1,15 +1,23 @@
 
-<!-- ================= HEADER ================= -->
+<!-- ================= PROFILE BANNER ================= -->
 
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:101522,100:263B5A&height=190&section=header&text=ROSHAN%20AMALRAJ&fontSize=42&fontColor=ffffff&fontAlignY=42&desc=PYTHON%20DEVELOPER%20%7C%20AI%20APPLICATION%20DEVELOPER&descSize=14&descAlignY=65" />
+
+  <img src="./assets/developer-banner.jpeg" width="100%" alt="Developer Banner" />
+
+  <h1>B. ROSHAN AMALRAJ</h1>
+
+  <p><b>Python Developer | AI Application Developer</b></p>
+
 </div>
+
+---
 
 <!-- ================= ABOUT ME ================= -->
 
-<h2>👨🏻‍💻 About Me</h2>
+<h2>About Me</h2>
 
-<table border="0">
+<table>
 <tr>
 <td width="58%" valign="top">
 
@@ -24,7 +32,7 @@ about:
   - Web Application Development
   - REST API Development
 
-tech:
+technical_skills:
   programming:
     - Python
     - C
@@ -37,7 +45,7 @@ tech:
   frontend:
     - HTML5
     - CSS3
-    - Bootstrap
+    - Bootstrap 5
 
   database:
     - SQL
@@ -46,18 +54,23 @@ development:
   - Independent Coding
   - AI-Assisted Development
   - Problem Solving
+  - Debugging
 
-location: Thanjavur, India
+location: Thanjavur, Tamil Nadu, India
 ```
 
 </td>
 <td width="42%" valign="middle">
 
-<img width="100%" src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=650&auto=format&fit=crop&q=85" />
+I'm a passionate Python Developer with hands-on experience in Python development and AI-powered applications.
 
-<p align="center">
-  <i>Building ideas into practical applications.</i>
-</p>
+I enjoy building practical software solutions, solving real-world problems, and continuously improving my development skills using modern technologies and AI-assisted development workflows.
+
+**Education:** M.Sc. Information Technology
+
+**Focus:** Python & Web Development
+
+**Interests:** AI Application Development
 
 </td>
 </tr>
@@ -67,100 +80,124 @@ location: Thanjavur, India
 
 <!-- ================= CONNECT ================= -->
 
-<h2>📬 Connect With Me</h2>
+<h2>Connect With Me</h2>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/roshan-amalraj-359011280">
-    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://www.instagram.com/roshanamalraj?hvrq=NW9uYjh1cmpodmw5">
-    <img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-  </a>
-  <a href="https://roshan-amalraj.netlify.app">
-    <img src="https://img.shields.io/badge/PORTFOLIO-20232A?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-  </a>
-  <a href="mailto:roshanamalraj2505@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
+
+<a href="https://www.linkedin.com/in/roshan-amalraj-359011280">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://www.instagram.com/roshanamalraj?hvrq=NW9uYjh1cmpodmw5">
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+</a>
+
+<a href="https://roshan-amalraj.netlify.app">
+<img src="https://img.shields.io/badge/Portfolio-222222?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+
+<a href="mailto:roshanamalraj2505@gmail.com">
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://github.com/RoshanAmalraj">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
 </p>
 
 ---
 
 <!-- ================= TECH STACK ================= -->
 
-<h2>⚙️ Tech Stack</h2>
+<h2>Tech Stack</h2>
 
-<h3>Programming & Development</h3>
+<h3>Programming Languages</h3>
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,c,js,django,html,css,bootstrap" />
+<p>
+<img src="https://skillicons.dev/icons?i=python,c,js"/>
 </p>
 
-<h3>Tools & Technologies</h3>
+<h3>Frameworks & Web Technologies</h3>
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,mysql" />
+<p>
+<img src="https://skillicons.dev/icons?i=django,html,css,bootstrap"/>
+</p>
+
+<h3>Database & API Development</h3>
+
+<p>
+<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/REST_API-009688?style=flat-square"/>
+<img src="https://img.shields.io/badge/Django_REST_Framework-A30000?style=flat-square"/>
+</p>
+
+<h3>Tools & Development Environment</h3>
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode"/>
 </p>
 
 <h3>AI Development Tools</h3>
 
-<p align="left">
-  <img src="https://img.shields.io/badge/ChatGPT-20232A?style=flat-square&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/Claude-20232A?style=flat-square&logo=anthropic&logoColor=white" />
-  <img src="https://img.shields.io/badge/Gemini-20232A?style=flat-square&logo=googlegemini&logoColor=white" />
-  <img src="https://img.shields.io/badge/Cursor-20232A?style=flat-square" />
-  <img src="https://img.shields.io/badge/Bolt.new-20232A?style=flat-square" />
-  <img src="https://img.shields.io/badge/Antigravity-20232A?style=flat-square" />
+<p>
+<img src="https://img.shields.io/badge/ChatGPT-20232A?style=flat-square&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/Claude-20232A?style=flat-square"/>
+<img src="https://img.shields.io/badge/Gemini-20232A?style=flat-square&logo=googlegemini&logoColor=white"/>
+<img src="https://img.shields.io/badge/Cursor-20232A?style=flat-square"/>
+<img src="https://img.shields.io/badge/Bolt.new-20232A?style=flat-square"/>
+<img src="https://img.shields.io/badge/Google_Antigravity-20232A?style=flat-square"/>
 </p>
 
 ---
 
 <!-- ================= PROJECTS ================= -->
 
-<h2>🚀 Featured Projects</h2>
+<h2>Featured Projects</h2>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### Cool Care
+<h3>Cool Care</h3>
 
-**Python · Django · DRF · SQL**
+<b>Python | Django | DRF | SQL | HTML | CSS | JavaScript</b>
 
-Home appliance repair platform connecting customers with verified technicians.
-
-- Service booking
-- Technician assignment
-- Live status updates
-- Digital receipt generation
+- Home appliance repair platform.
+- Connects customers with verified technicians.
+- Real-time booking and service tracking.
+- Technician assignment and live status updates.
+- Automated digital receipt generation.
 
 <a href="https://github.com/RoshanAmalraj/CoolCare">View Repository →</a>
 
 </td>
 <td width="50%" valign="top">
 
-### Personal Portfolio
+<h3>Personal Portfolio</h3>
 
-**Python · Django · SQL · Bootstrap**
+<b>Python | Django | SQL | HTML | CSS | Bootstrap | JavaScript</b>
 
-Responsive portfolio website showcasing projects, skills and certifications.
-
-- Mobile-friendly UI
-- Modular templates
-- Project showcase
+- Responsive personal portfolio website.
+- Showcases projects, skills and certifications.
+- Mobile-friendly interface.
+- Modular templates for content updates.
 
 <a href="https://roshan-amalraj.netlify.app">Visit Portfolio →</a>
 
 </td>
 </tr>
+
 <tr>
 <td colspan="2">
 
-### AR Legal Chamber
+<h3>AR Legal Chamber</h3>
 
-**Python · Django · SQL · HTML · CSS · Bootstrap**
+<b>Python | Django | SQL | HTML | CSS | Bootstrap | JavaScript</b>
 
-Developed a responsive website for an online course provider to showcase its courses and content.
+- Developed the website for an online course provider.
+- Created a responsive layout to showcase courses.
+- Used Google Antigravity and Claude in the development workflow.
 
 </td>
 </tr>
@@ -170,7 +207,7 @@ Developed a responsive website for an online course provider to showcase its cou
 
 <!-- ================= EXPERIENCE ================= -->
 
-<h2>💼 Experience</h2>
+<h2>Experience</h2>
 
 **Freelance Web Developer | 2026**
 
@@ -182,7 +219,7 @@ Personal Portfolio Website for a PhD Scholar
 
 <!-- ================= EDUCATION ================= -->
 
-<h2>🎓 Education</h2>
+<h2>Education</h2>
 
 | Qualification | Institution | Year | CGPA |
 |---|---|---|---|
@@ -193,54 +230,58 @@ Personal Portfolio Website for a PhD Scholar
 
 <!-- ================= CERTIFICATIONS ================= -->
 
-<h2>📜 Certifications</h2>
+<h2>Certifications</h2>
 
-- Python Full Stack Development – QSpiders
+- Python Full Stack Development Certificate – QSpiders
 - TCS iON Career Edge – Young Professional Certificate
 
 ---
 
 <!-- ================= GITHUB ANALYTICS ================= -->
 
-<h2>📊 GitHub Analytics</h2>
+<h2>GitHub Analytics</h2>
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=RoshanAmalraj&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RoshanAmalraj&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=RoshanAmalraj&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RoshanAmalraj&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117"/>
 </p>
 
 <p align="center">
-  <img width="75%" src="https://github-readme-streak-stats.herokuapp.com/?user=RoshanAmalraj&theme=github-dark-blue&hide_border=true&background=0D1117" />
+<img width="75%" src="https://github-readme-streak-stats.herokuapp.com/?user=RoshanAmalraj&theme=github-dark-blue&hide_border=true"/>
 </p>
 
-<h3>Contribution Graph</h3>
+<h3>Contribution Activity</h3>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=RoshanAmalraj&bg_color=0D1117&color=58A6FF&line=1F6FEB&point=FFFFFF&area=true&hide_border=true" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=RoshanAmalraj&theme=github-compact&hide_border=true&area=true"/>
 
 ---
 
 <!-- ================= TROPHIES ================= -->
 
-<h2>🏆 GitHub Trophies</h2>
+<h2>GitHub Trophies</h2>
 
 <p align="center">
-  <img width="100%" src="https://github-profile-trophy.vercel.app/?username=RoshanAmalraj&theme=darkhub&no-frame=true&no-bg=true&row=2&column=4" />
+<img width="100%" src="https://github-profile-trophy.vercel.app/?username=RoshanAmalraj&theme=darkhub&no-frame=true&row=2&column=4"/>
 </p>
 
 ---
 
-<!-- ================= FOOTER ================= -->
+<!-- ================= INTERESTS ================= -->
 
-<h2>🌱 Interests</h2>
+<h2>Interests</h2>
 
-<p>
-  Self-learning &nbsp; · &nbsp; Competitive Programming &nbsp; · &nbsp; Chess
+Self-learning · Competitive Programming · Chess
+
+<h2>Languages</h2>
+
+English · Tamil (Native)
+
+---
+
+<p align="center">
+<i>Learning. Building. Improving.</i>
 </p>
 
 <p align="center">
-  <i>"Learning. Building. Improving."</i>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=RoshanAmalraj&style=flat-square&color=58A6FF&label=PROFILE+VIEWS" />
+<img src="https://komarev.com/ghpvc/?username=RoshanAmalraj&style=flat-square&color=grey&label=PROFILE+VIEWS"/>
 </p>
