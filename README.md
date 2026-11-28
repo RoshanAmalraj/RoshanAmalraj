@@ -3,7 +3,7 @@
 
 <!-- ================= PROFILE BANNER ================= -->
 <div align="center">
-  <img src="./developer-banner.jpeg" width="100%" alt="Developer Banner" />
+  <img src="./developer-baner.jpeg" width="100%" alt="Developer Banner" />
   <h1>B. ROSHAN AMALRAJ</h1>
   <p>Python Developer | AI Application Developer</p>
 </div>
