@@ -1,5 +1,5 @@
 
-<!-- HEADER: KEEP EXISTING BANNER -->
+<!-- ================= PROFILE BANNER ================= -->
 
 <div align="center">
   <img src="./developer-banner.png" width="100%" alt="Developer Banner" />
@@ -16,6 +16,8 @@
 ```yaml
 name: Roshan Amalraj B
 location: Thanjavur, India
+
+role: Python Developer
 
 education:
   degree: M.Sc. Information Technology
@@ -42,23 +44,29 @@ interests:
 </td>
 <td width="45%" valign="middle">
 
-<img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=650&h=700&fit=crop" width="100%" alt="Developer workspace" />
+I'm a passionate Python Developer with hands-on experience in Python development and AI-powered applications.
+
+I enjoy building practical software solutions, solving real-world problems, and continuously improving my development skills using modern technologies and AI-assisted development workflows.
+
+**Education:** M.Sc. Information Technology
+
+**Focus:** Python & Web Development
+
+**Interests:** AI Application Development
 
 </td>
 </tr>
 </table>
-
-> "The more you build, the more you learn."
 
 ---
 
 ## Connect With Me
 
 <p align="center">
-<a href="https://www.linkedin.com/in/roshan-amalraj-359011280"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://www.instagram.com/roshanamalraj?hvrq=NW9uYjh1cmpodmw5"><img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-<a href="https://roshan-amalraj.netlify.app"><img src="https://img.shields.io/badge/PORTFOLIO-333333?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-<a href="mailto:roshanamalraj2505@gmail.com"><img src="https://img.shields.io/badge/EMAIL-BB4430?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/roshan-amalraj-359011280"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://www.instagram.com/roshanamalraj?hvrq=NW9uYjh1cmpodmw5"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
+<a href="https://roshan-amalraj.netlify.app"><img src="https://img.shields.io/badge/Portfolio-333333?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+<a href="mailto:roshanamalraj2505@gmail.com"><img src="https://img.shields.io/badge/Email-BB4430?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
 
 ---
@@ -72,21 +80,20 @@ interests:
 **Backend & Development**
 
 <p>
-<img src="https://img.shields.io/badge/Django_REST_Framework-9B1C31?style=flat-square" />
-<img src="https://img.shields.io/badge/REST_API-555555?style=flat-square" />
-<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-<img src="https://img.shields.io/badge/OOP-555555?style=flat-square" />
+<img src="https://img.shields.io/badge/Django_REST_Framework-9B1C31?style=flat-square"/>
+<img src="https://img.shields.io/badge/REST_API-555555?style=flat-square"/>
+<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
 </p>
 
 **AI Development Tools**
 
 <p>
-<img src="https://img.shields.io/badge/ChatGPT-20232A?style=flat-square&logo=openai&logoColor=white" />
-<img src="https://img.shields.io/badge/Claude-20232A?style=flat-square" />
-<img src="https://img.shields.io/badge/Cursor-20232A?style=flat-square" />
-<img src="https://img.shields.io/badge/Gemini-20232A?style=flat-square&logo=googlegemini&logoColor=white" />
-<img src="https://img.shields.io/badge/Bolt.new-20232A?style=flat-square" />
-<img src="https://img.shields.io/badge/Antigravity-20232A?style=flat-square" />
+<img src="https://img.shields.io/badge/ChatGPT-20232A?style=flat-square&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/Claude-20232A?style=flat-square"/>
+<img src="https://img.shields.io/badge/Cursor-20232A?style=flat-square"/>
+<img src="https://img.shields.io/badge/Gemini-20232A?style=flat-square&logo=googlegemini&logoColor=white"/>
+<img src="https://img.shields.io/badge/Bolt.new-20232A?style=flat-square"/>
+<img src="https://img.shields.io/badge/Antigravity-20232A?style=flat-square"/>
 </p>
 
 ---
@@ -146,36 +153,42 @@ Personal Portfolio Website for a PhD Scholar
 
 ## Certifications
 
-- Python Full Stack Development — QSpiders
-- TCS iON Career Edge — Young Professional Certificate
+- Python Full Stack Development Certificate – QSpider
+- TCS iON Career Edge – Young Professional Certificate
 
 ---
 
 ## GitHub Analytics
 
 <p align="center">
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=RoshanAmalraj&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RoshanAmalraj&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=RoshanAmalraj&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RoshanAmalraj&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117"/>
 </p>
 
 <p align="center">
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=RoshanAmalraj&theme=github-compact&hide_border=true&area=true" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=RoshanAmalraj&theme=github-compact&hide_border=true&area=true"/>
 </p>
 
 <p align="center">
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=RoshanAmalraj&theme=github-dark-blue&hide_border=true" />
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=RoshanAmalraj&theme=github-dark-blue&hide_border=true"/>
 </p>
 
 ---
 
-## GitHub Trophies
+## GitHub Achievements
 
-<p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=RoshanAmalraj&theme=darkhub&no-frame=true&row=2&column=4" width="100%" />
-</p>
+View my genuine GitHub achievements on my official profile:
+
+[View GitHub Achievements](https://github.com/RoshanAmalraj?tab=achievements)
+
+*Only achievements officially unlocked by my GitHub account should be shown. Do not use third-party trophy generators or fabricated achievement cards.*
 
 ---
 
 <p align="center">
 English · Tamil
+</p>
+
+<p align="center">
+Learning. Building. Improving.
 </p>
