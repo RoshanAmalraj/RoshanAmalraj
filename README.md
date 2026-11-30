@@ -1,6 +1,6 @@
  <!-- DEVELOPER BANNER -->
 <p align="center">
-  <img src="./Modern Developer Workspace Banner.png" width="100%" alt="Roshan Amalraj - Developer Banner" />
+  <img src="./developer-banner.png" width="100%" alt="Roshan Amalraj - Developer Banner" />
 </p>
 
 <!-- ABOUT ME -->
@@ -11,7 +11,7 @@
 <td width="55%" valign="middle">
 
 <p align="center">
-  <img src="./roshan-terminal-typing.gif" width="100%" alt="Python terminal typing animation" />
+  <img src="./roshan-terminal-typing-roomy.gif" width="100%" alt="Python terminal typing animation" />
 </p>
 
 </td>
@@ -179,7 +179,7 @@ Young Professional Certificate
 <h3 align="center">Most Used Languages</h3>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RoshanAmalraj&layout=compact&theme=github_dark&hide_border=true&hide_progress=true" />
+  Python &nbsp; • &nbsp; JavaScript &nbsp; • &nbsp; HTML &nbsp; • &nbsp; CSS &nbsp; • &nbsp; C
 </p>
 
 <p align="center">
