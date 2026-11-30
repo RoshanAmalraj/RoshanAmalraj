@@ -1,6 +1,6 @@
  <!-- DEVELOPER BANNER -->
 <p align="center">
-  <img src="./developer-banner.png" width="100%" alt="Roshan Amalraj - Developer Banner" />
+  <img src="./Modern Developer Workspace Banner.png" width="100%" alt="Roshan Amalraj - Developer Banner" />
 </p>
 
 <!-- ABOUT ME -->
