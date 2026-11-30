@@ -8,10 +8,10 @@
 
 <table>
 <tr>
-<td width="55%" valign="top">
+<td width="55%" valign="middle">
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=2500&pause=900&color=58A6FF&background=0D1117&center=false&vCenter=true&width=480&height=240&lines=class+Developer%3A;++++name+%3D+%22B.+Roshan+Amalraj%22;++++role+%3D+%22Python+Developer%22;++++education+%3D+%22M.Sc.+IT%22;++++skills+%3D+%5B%22Python%22%2C+%22JavaScript%22%5D;++++goal+%3D+%22Building+useful+apps%22" alt="Python code typing animation" />
+  <img src="./roshan-terminal-typing.gif" width="100%" alt="Python terminal typing animation" />
 </p>
 
 </td>
@@ -179,7 +179,7 @@ Young Professional Certificate
 <h3 align="center">Most Used Languages</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,c,html,css" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RoshanAmalraj&layout=compact&theme=github_dark&hide_border=true&hide_progress=true" />
 </p>
 
 <p align="center">
