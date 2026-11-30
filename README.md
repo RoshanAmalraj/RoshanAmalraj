@@ -1,58 +1,43 @@
+ 
+<!-- PROFILE BANNER -->
+<p align="center">
+  <img src="./developer-banner.png" width="100%" alt="Roshan Amalraj - Developer Banner" />
+</p>
 
-<!-- ================= PROFILE BANNER ================= -->
-
-<div align="center">
-  <img src="./developer-banner.png" width="100%" alt="Developer Banner" />
-</div>
-
----
+<!-- INTRODUCTION -->
+<table>
+<tr>
+<td width="65%" valign="middle">
 
 ## About Me
 
-<table>
-<tr>
-<td width="55%" valign="top">
+```python
+class RoshanAmalraj:
+    def __init__(self):
+        self.name = "B. Roshan Amalraj"
+        self.role = "Python Developer"
+        self.education = "M.Sc. Information Technology"
+        self.interests = [
+            "Python Development",
+            "Web Development",
+            "Problem Solving",
+            "Building Real-World Projects"
+        ]
 
-```yaml
-name: Roshan Amalraj B
-location: Thanjavur, India
-
-role: Python Developer
-
-education:
-  degree: M.Sc. Information Technology
-  college: Bharath College of Science & Management
-  graduation: 2025
-
-building:
-  - Python Applications
-  - Django Web Applications
-  - REST APIs
-  - AI-powered Applications
-
-learning:
-  - Backend Development
-  - Application Development
-  - Problem Solving
-
-interests:
-  - Software Development
-  - Artificial Intelligence
-  - Technology
+    def say_hi(self):
+        print("Thanks for visiting my profile!")
 ```
 
+I am a passionate **Python Developer** interested in building practical and user-friendly applications.
+
+I can independently write code and develop applications using my programming knowledge. I also use AI tools as an additional support to improve development speed and explore new technologies.
+
 </td>
-<td width="45%" valign="middle">
+<td width="35%" align="center" valign="middle">
 
-I'm a passionate Python Developer with hands-on experience in Python development and AI-powered applications.
+<img src="https://github.com/RoshanAmalraj.png" width="210" alt="Roshan Amalraj" />
 
-I enjoy building practical software solutions, solving real-world problems, and continuously improving my development skills using modern technologies and AI-assisted development workflows.
-
-**Education:** M.Sc. Information Technology
-
-**Focus:** Python & Web Development
-
-**Interests:** AI Application Development
+**Python Developer**
 
 </td>
 </tr>
@@ -63,132 +48,144 @@ I enjoy building practical software solutions, solving real-world problems, and 
 ## Connect With Me
 
 <p align="center">
-<a href="https://www.linkedin.com/in/roshan-amalraj-359011280"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://www.instagram.com/roshanamalraj?hvrq=NW9uYjh1cmpodmw5"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
-<a href="https://roshan-amalraj.netlify.app"><img src="https://img.shields.io/badge/Portfolio-333333?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
-<a href="mailto:roshanamalraj2505@gmail.com"><img src="https://img.shields.io/badge/Email-BB4430?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://roshan-amalraj.netlify.app">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-222222?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/roshan-amalraj-359011280">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/RoshanAmalraj">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.instagram.com/roshanamalraj">
+    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
 </p>
 
 ---
 
-## Tech Stack
+## Technical Skills
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=python,c,js,html,css,bootstrap,django,mysql,git,github,vscode" />
+### Programming Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=python,js,c,html,css" />
 </p>
 
-**Backend & Development**
-
+### Frameworks & Libraries
 <p>
-<img src="https://img.shields.io/badge/Django_REST_Framework-9B1C31?style=flat-square"/>
-<img src="https://img.shields.io/badge/REST_API-555555?style=flat-square"/>
-<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+  <img src="https://skillicons.dev/icons?i=django,bootstrap,react" />
 </p>
 
-**AI Development Tools**
-
+### Database & Tools
 <p>
-<img src="https://img.shields.io/badge/ChatGPT-20232A?style=flat-square&logo=openai&logoColor=white"/>
-<img src="https://img.shields.io/badge/Claude-20232A?style=flat-square"/>
-<img src="https://img.shields.io/badge/Cursor-20232A?style=flat-square"/>
-<img src="https://img.shields.io/badge/Gemini-20232A?style=flat-square&logo=googlegemini&logoColor=white"/>
-<img src="https://img.shields.io/badge/Bolt.new-20232A?style=flat-square"/>
-<img src="https://img.shields.io/badge/Antigravity-20232A?style=flat-square"/>
+  <img src="https://skillicons.dev/icons?i=mysql,sqlite,git,github,vscode" />
+</p>
+
+### AI Development Tools
+<p>
+  <img src="https://img.shields.io/badge/ChatGPT-74AA9C?style=flat-square&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white" />
+  <img src="https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cursor-222222?style=flat-square&logo=cursor&logoColor=white" />
 </p>
 
 ---
 
-## Projects
+## Featured Projects
 
-**Cool Care**
+<table>
+<tr>
+<td width="50%" valign="top">
 
-`Python` `Django` `DRF` `SQL` `HTML` `CSS` `JavaScript`
+### Cool Care
 
-A home appliance repair platform connecting customers with verified technicians.
+A home appliance service platform designed to connect customers with technicians.
 
-- Service booking and tracking
+- Service booking
 - Technician assignment
-- Live status updates
-- Automated digital receipts
+- Booking status tracking
+- Digital receipt generation
 
-[Repository](https://github.com/RoshanAmalraj/CoolCare)
+[View Project](https://github.com/RoshanAmalraj/CoolCare)
 
-**Personal Portfolio Website**
+</td>
+<td width="50%" valign="top">
 
-`Python` `Django` `SQL` `HTML` `CSS` `Bootstrap` `JavaScript`
+### Personal Portfolio
 
-- Responsive personal portfolio website
-- Project and certification showcase
-- Modular templates and mobile-friendly UI
+A responsive portfolio website showcasing my development journey.
 
-[Portfolio Website](https://roshan-amalraj.netlify.app)
+- Personal introduction
+- Skills and projects
+- Responsive interface
+- Professional profile
 
-**AR Legal Chamber**
+[View Portfolio](https://roshan-amalraj.netlify.app)
 
-`Python` `Django` `SQL` `HTML` `CSS` `Bootstrap` `JavaScript`
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-- Developed a website for an online course provider
-- Responsive course showcase and user-friendly layout
+### AR Legal Chamber
+
+A website project focused on presenting services and information through a user-friendly interface.
+
+</td>
+<td width="50%" valign="top">
+
+### Smartshop Online Shopping
+
+An online shopping project.
+
+[View Repository](https://github.com/RoshanAmalraj/smartshop-online-shopping)
+
+</td>
+</tr>
+</table>
 
 ---
 
 ## Experience
 
-**Freelance Web Developer** · 2026
+**Freelance Web Developer**  
+*2026*
 
-Personal Portfolio Website for a PhD Scholar
-
-- Designed and developed a responsive personal portfolio website.
+- Developed a personal portfolio website for a PhD Scholar.
+- Worked on responsive web interfaces and project presentation.
+- Used programming skills and AI-assisted tools during development.
 
 ---
 
 ## Education
 
-| Degree | Institution | Year | CGPA |
+| Qualification | Institution | Year | Result |
 |---|---|---|---|
-| M.Sc. Information Technology | Bharath College of Science & Management | 2023–2025 | 8.03 |
-| B.Sc. Information Technology | Bharath College of Science & Management | 2020–2023 | 7.98 |
+| M.Sc. Information Technology | Bharath College of Science & Management | 2023–2025 | 8.03 CGPA |
+| B.Sc. Information Technology | Bharath College of Science & Management | 2020–2023 | 7.98 CGPA |
 
 ---
 
 ## Certifications
 
-- Python Full Stack Development Certificate – QSpider
-- TCS iON Career Edge – Young Professional Certificate
+- **Python Full Stack Development Certificate** — QSpider
+- **TCS iON Career Edge – Young Professional Certificate** — TCS iON
 
 ---
 
-## GitHub Analytics
+## GitHub Statistics
 
 <p align="center">
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=RoshanAmalraj&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117"/>
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RoshanAmalraj&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=RoshanAmalraj&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RoshanAmalraj&layout=compact&theme=github_dark&hide_border=true" />
 </p>
 
 <p align="center">
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=RoshanAmalraj&theme=github-compact&hide_border=true&area=true"/>
-</p>
-
-<p align="center">
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=RoshanAmalraj&theme=github-dark-blue&hide_border=true"/>
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=RoshanAmalraj&theme=github-compact&hide_border=true" />
 </p>
 
 ---
 
-## GitHub Achievements
-
-View my genuine GitHub achievements on my official profile:
-
-[View GitHub Achievements](https://github.com/RoshanAmalraj?tab=achievements)
-
-*Only achievements officially unlocked by my GitHub account should be shown. Do not use third-party trophy generators or fabricated achievement cards.*
-
----
-
 <p align="center">
-English · Tamil
-</p>
-
-<p align="center">
-Learning. Building. Improving.
+  <sub>Building, learning, and improving — one project at a time.</sub>
 </p>
